@@ -1,0 +1,8 @@
+ID,Date raised,Risk description,Category,Likelihood (1-5),Impact (1-5),Score,Owner,Response,Mitigation actions,Trigger / early warning,Status,Last reviewed
+R01,Week 1,"Key vendor misses integration deadline, delaying go-live",Schedule,3,4,12,Tech lead,Reduce,"Weekly vendor checkpoints; agree penalty clause; prepare manual workaround",Vendor misses any interim milestone,Open,Week 12
+R02,Week 1,"Not enough trained staff ready for launch",Resources,3,5,15,Operations lead,Reduce,"Start hiring 4 weeks early; run two training cohorts; cross-train existing team",Fewer than 80% of hires pass training by Week 10,Open,Week 12
+R03,Week 2,"New data protection rules require changes to customer consent flow",Compliance,2,4,8,Compliance lead,Reduce,"Early review with compliance; build consent screens as configurable",Regulator publishes draft guidance,Open,Week 11
+R04,Week 3,"Budget overrun from currency movement on imported hardware",Budget,3,3,9,Finance partner,Transfer,"Fix prices in local currency in the contract; hold 5% contingency",Exchange rate moves more than 5%,Open,Week 12
+R05,Week 4,"Users reject the new tool and keep using spreadsheets",Adoption,3,4,12,Product owner,Reduce,"Involve team leads in testing; floor-walkers for first 2 weeks; track daily usage",Daily active users below 60% in week 1,Open,Week 12
+R06,Week 5,"Sponsor moves role mid-project",Stakeholder,2,4,8,Project manager,Accept,"Keep decisions logged; brief deputy sponsor monthly",Org restructure announced,Open,Week 10
+R07,Week 6,"Data migration errors corrupt customer records",Quality,2,5,10,Tech lead,Avoid,"Two full test migrations; reconciliation reports; rollback plan signed off",Test migration error rate above 0.5%,Closed,Week 9
